@@ -1,5 +1,5 @@
 # CLAUDE.md 规则配置工具
-
+<img width="1062" height="792" alt="Image" src="https://github.com/user-attachments/assets/3a46bc44-34ba-467a-a5e7-9ac7f68bb222" />
 图形化界面，用于自定义 Claude Code 的全局规则（CLAUDE.md），支持选择、编辑、新增、删除规则，并可一键生成配置文件。
 
 ## 功能
